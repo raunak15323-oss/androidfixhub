@@ -1,97 +1,28 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AndroidFixHub - Android tools, ADB/Fastboot guides, custom ROM help and troubleshooting.">
-<title>AndroidFixHub — Android Tools & Fixes</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="index.html"><span>⚡</span> AndroidFixHub</a>
-  <nav>
-    <a href="#tools">Tools</a><a href="#guides">Guides</a><a href="#errors">Errors</a>
-  </nav>
-</header>
-
-<main>
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">ANDROID • ADB • FASTBOOT • CUSTOM ROMS</p>
-    <h1>Fix Android problems.<br><span>Without the headache.</span></h1>
-    <p class="lead">Free browser-based Android tools, practical flashing guides and troubleshooting resources for power users.</p>
-    <div class="actions"><a class="btn primary" href="#tools">Explore tools</a><a class="btn" href="#guides">View guides</a></div>
-  </div>
-  <div class="hero-card">
-    <div class="terminal"><div><i></i><i></i><i></i></div>
-      <p>$ adb devices</p><p class="ok">device connected ✓</p>
-      <p>$ fastboot devices</p><p class="ok">ready for flashing ✓</p>
-    </div>
-  </div>
-</section>
-
-<section class="stats">
-  <div><strong>100%</strong><span>Free tools</span></div>
-  <div><strong>0</strong><span>Downloads required</span></div>
-  <div><strong>24/7</strong><span>Access</span></div>
-</section>
-
-<section id="tools" class="section">
-  <div class="section-head"><div><p class="eyebrow">FREE UTILITIES</p><h2>Android tools</h2></div><p>Everything runs locally in your browser.</p></div>
-  <div class="grid">
-    <article class="card tool">
-      <div class="icon">⌨</div><h3>ADB Command Generator</h3><p>Generate common ADB commands without memorising syntax.</p>
-      <select id="adbAction"><option value="devices">List connected devices</option><option value="reboot">Reboot device</option><option value="recovery">Reboot to recovery</option><option value="bootloader">Reboot to bootloader</option><option value="shell">Open shell</option><option value="install">Install APK</option></select>
-      <input id="apkPath" class="optional" placeholder="APK path (for Install APK)">
-      <code id="adbOutput">adb devices</code><button class="small" onclick="copyText('adbOutput')">Copy command</button>
-    </article>
-
-    <article class="card tool">
-      <div class="icon">⚙</div><h3>Fastboot Command Generator</h3><p>Generate basic, safer fastboot commands for your workflow.</p>
-      <select id="fastAction"><option value="devices">List device</option><option value="reboot">Reboot system</option><option value="recovery">Reboot recovery</option><option value="bootloader">Reboot bootloader</option><option value="getvar">Get device variables</option></select>
-      <code id="fastOutput">fastboot devices</code><button class="small" onclick="copyText('fastOutput')">Copy command</button>
-      <p class="warning">⚠ Never flash or erase partitions unless you know the exact device/partition layout.</p>
-    </article>
-
-    <article class="card tool">
-      <div class="icon">▦</div><h3>DPI Calculator</h3><p>Calculate Android density from resolution and physical screen size.</p>
-      <div class="two"><input id="dpiW" type="number" placeholder="Width px"><input id="dpiH" type="number" placeholder="Height px"></div>
-      <input id="dpiSize" type="number" step="0.1" placeholder="Screen size in inches">
-      <button class="small" onclick="calcDpi()">Calculate DPI</button>
-      <div id="dpiResult" class="result">—</div>
-    </article>
-
-    <article class="card tool">
-      <div class="icon">#</div><h3>Hash Checker</h3><p>Calculate SHA-256, SHA-1 or MD5 for a file in your browser.</p>
-      <input id="hashFile" type="file">
-      <select id="hashAlgo"><option value="SHA-256">SHA-256</option><option value="SHA-1">SHA-1</option><option value="MD5">MD5 (not supported by Web Crypto)</option></select>
-      <button class="small" onclick="hashFile()">Calculate hash</button>
-      <div id="hashResult" class="result">—</div>
-    </article>
-  </div>
-</section>
-
-<section id="guides" class="section alt">
-  <div class="section-head"><div><p class="eyebrow">KNOWLEDGE BASE</p><h2>Popular guides</h2></div></div>
-  <div class="grid">
-    <a class="card guide" href="guides/adb-fastboot.html"><span>ADB / FASTBOOT</span><h3>ADB & Fastboot: beginner guide</h3><p>Understand devices, commands, drivers and safe troubleshooting.</p><b>Read guide →</b></a>
-    <a class="card guide" href="guides/custom-rom.html"><span>CUSTOM ROM</span><h3>How to plan a custom ROM install</h3><p>Backups, compatibility, recovery, firmware and clean-flash basics.</p><b>Read guide →</b></a>
-    <a class="card guide" href="guides/gapps.html"><span>GAPPS</span><h3>GApps compatibility explained</h3><p>Android version, architecture and package selection explained.</p><b>Read guide →</b></a>
-  </div>
-</section>
-
-<section id="errors" class="section">
-  <div class="section-head"><div><p class="eyebrow">TROUBLESHOOTING</p><h2>Common errors</h2></div></div>
-  <div class="error-list">
-    <a href="guides/errors/cannot-find-partition.html"><strong>cannot find partition</strong><span>Understand why fastboot rejects a partition.</span>→</a>
-    <a href="guides/errors/device-not-detected.html"><strong>device not detected</strong><span>USB, drivers, debugging and fastboot checks.</span>→</a>
-    <a href="guides/errors/bootloop.html"><strong>bootloop after ROM install</strong><span>Safe diagnostic sequence before panic.</span>→</a>
-  </div>
-</section>
-</main>
-
-<footer><div><strong>⚡ AndroidFixHub</strong><p>Independent Android tools & troubleshooting resource.</p></div><div><a href="#">Privacy</a><a href="#">Disclaimer</a><a href="#">Contact</a></div><small>© 2026 AndroidFixHub. Always verify device-specific instructions before flashing.</small></footer>
-<script src="script.js"></script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AndroidFixHub — free Android tools, ADB, Fastboot, custom ROM guides and troubleshooting."><meta name="theme-color" content="#090b0e"><title>AndroidFixHub — Android Tools & Fixes</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="topbar"><a class="brand" href="index.html">⚡ AndroidFixHub</a><nav><a href="#tools">Tools</a><a href="#guides">Guides</a><a href="#errors">Fixes</a></nav><button class="menu">☰</button></header>
+<main><section class="hero"><div><p class="eyebrow">ANDROID • ADB • FASTBOOT • CUSTOM ROMS</p><h1>Your Android problem.<br><span>One place to fix it.</span></h1><p class="lead">Free browser tools, practical Android guides and troubleshooting resources for beginners and power users.</p><div class="searchbox">⌕<input id="siteSearch" placeholder="Search tools, guides or errors…"><kbd>Ctrl K</kbd></div><div id="searchResults"></div><div class="actions"><a class="btn primary" href="#tools">Explore tools</a><a class="btn" href="#guides">Browse guides</a></div></div><div class="hero-card"><div class="terminal"><div>● ● ●</div><p>$ adb devices</p><p class="ok">device connected ✓</p><p>$ fastboot devices</p><p class="ok">ready ✓</p><p>$ androidfixhub</p><p class="muted">tools loaded…</p></div></div></section>
+<section class="stats"><div><strong>10+</strong><span>Free tools</span></div><div><strong>15+</strong><span>Guides & fixes</span></div><div><strong>100%</strong><span>Browser based</span></div></section>
+<section id="tools" class="section"><div class="section-head"><div><p class="eyebrow">FREE UTILITIES</p><h2>Android tools</h2></div><p>No signup. No downloads.</p></div><div class="grid">
+<article class="card tool searchable" data-title="ADB Command Generator"><div class="icon">⌨</div><h3>ADB Command Generator</h3><p>Generate common ADB commands.</p><select id="adbAction"><option value="devices">List devices</option><option value="reboot">Reboot</option><option value="recovery">Reboot recovery</option><option value="bootloader">Reboot bootloader</option><option value="shell">Open shell</option><option value="install">Install APK</option></select><input id="apkPath" placeholder="APK path"><code id="adbOutput">adb devices</code><button class="small" onclick="copyText('adbOutput',this)">Copy</button></article>
+<article class="card tool searchable" data-title="Fastboot Command Generator"><div class="icon">⚙</div><h3>Fastboot Command Generator</h3><p>Generate basic fastboot commands.</p><select id="fastAction"><option value="devices">List device</option><option value="reboot">Reboot</option><option value="recovery">Reboot recovery</option><option value="bootloader">Reboot bootloader</option><option value="getvar">Get variables</option></select><code id="fastOutput">fastboot devices</code><button class="small" onclick="copyText('fastOutput',this)">Copy</button><p class="warning">⚠ Never flash/erase partitions without exact device instructions.</p></article>
+<article class="card tool searchable" data-title="DPI Calculator"><div class="icon">▦</div><h3>DPI Calculator</h3><p>Estimate display DPI.</p><div class="two"><input id="dpiW" type="number" placeholder="Width px"><input id="dpiH" type="number" placeholder="Height px"></div><input id="dpiSize" type="number" step="0.1" placeholder="Size inches"><button class="small" onclick="calcDpi()">Calculate</button><div id="dpiResult" class="result">—</div></article>
+<article class="card tool searchable" data-title="Hash Checker SHA256 SHA1"><div class="icon">#</div><h3>Hash Checker</h3><p>SHA-256/SHA-1 locally in browser.</p><input id="hashFile" type="file"><select id="hashAlgo"><option>SHA-256</option><option>SHA-1</option></select><button class="small" onclick="hashFile()">Calculate</button><div id="hashResult" class="result">—</div></article>
+<article class="card tool searchable" data-title="Storage Converter GB GiB MB MiB"><div class="icon">💾</div><h3>Storage Converter</h3><p>Convert common storage units.</p><input id="storageValue" type="number" placeholder="Value"><select id="storageUnit"><option value="GB">GB → GiB</option><option value="GiB">GiB → GB</option><option value="MB">MB → MiB</option><option value="MiB">MiB → MB</option></select><button class="small" onclick="convertStorage()">Convert</button><div id="storageResult" class="result">—</div></article>
+<article class="card tool searchable" data-title="Base64 Encoder Decoder"><div class="icon">↔</div><h3>Base64 Encoder / Decoder</h3><p>Process text locally.</p><textarea id="baseText" rows="3" placeholder="Enter text"></textarea><div class="two"><button class="small" onclick="base64Encode()">Encode</button><button class="small" onclick="base64Decode()">Decode</button></div><div id="baseResult" class="result">—</div></article>
+<article class="card tool searchable" data-title="Unix Timestamp Converter"><div class="icon">◷</div><h3>Unix Timestamp</h3><p>Useful for Android logs.</p><input id="timestamp" type="number" placeholder="e.g. 1780000000"><button class="small" onclick="timestampConvert()">Convert</button><div id="timestampResult" class="result">—</div></article>
+<article class="card tool searchable" data-title="Percentage Calculator"><div class="icon">％</div><h3>Percentage Calculator</h3><p>Quick percentage calculations.</p><div class="two"><input id="pct" type="number" placeholder="%"><input id="pctValue" type="number" placeholder="Value"></div><button class="small" onclick="percentage()">Calculate</button><div id="pctResult" class="result">—</div></article>
+</div></section>
+<section id="guides" class="section alt"><div class="section-head"><div><p class="eyebrow">KNOWLEDGE BASE</p><h2>Android guides</h2></div></div><div class="grid">
+<a class="card guide searchable" data-title="ADB Fastboot beginner guide" href="guides/adb-fastboot.html"><span>ADB / FASTBOOT</span><h3>ADB & Fastboot beginner guide</h3><p>Drivers, debugging and safe starter commands.</p><b>Read guide →</b></a>
+<a class="card guide searchable" data-title="Custom ROM installation" href="guides/custom-rom.html"><span>CUSTOM ROM</span><h3>Plan a custom ROM install</h3><p>Compatibility, backups, firmware and recovery.</p><b>Read guide →</b></a>
+<a class="card guide searchable" data-title="GApps compatibility" href="guides/gapps.html"><span>GAPPS</span><h3>GApps compatibility explained</h3><p>Android version and architecture basics.</p><b>Read guide →</b></a>
+<a class="card guide searchable" data-title="Magisk Root" href="guides/magisk.html"><span>ROOT</span><h3>Magisk & root basics</h3><p>Systemless root, modules and compatibility.</p><b>Read guide →</b></a>
+<a class="card guide searchable" data-title="Bootloader unlock" href="guides/bootloader.html"><span>BOOTLOADER</span><h3>Before unlocking your bootloader</h3><p>Backups, OEM unlock and data-wipe warnings.</p><b>Read guide →</b></a>
+<a class="card guide searchable" data-title="Device not detected" href="guides/errors/device-not-detected.html"><span>FIX</span><h3>ADB/Fastboot not detected</h3><p>USB, drivers and debugging checks.</p><b>Read fix →</b></a>
+</div></section>
+<section id="errors" class="section"><div class="section-head"><div><p class="eyebrow">TROUBLESHOOTING</p><h2>Common Android errors</h2></div></div><div class="error-list">
+<a class="searchable" data-title="cannot find partition" href="guides/errors/cannot-find-partition.html"><strong>cannot find partition</strong><span>Why fastboot rejects a partition.</span>→</a>
+<a class="searchable" data-title="device not detected" href="guides/errors/device-not-detected.html"><strong>device not detected</strong><span>USB, drivers and fastboot checks.</span>→</a>
+<a class="searchable" data-title="bootloop after ROM" href="guides/errors/bootloop.html"><strong>bootloop after ROM install</strong><span>Safe diagnostic sequence.</span>→</a>
+</div></section></main>
+<footer><div><strong>⚡ AndroidFixHub</strong><p>Independent Android tools & troubleshooting resource.</p></div><small>© 2026 AndroidFixHub. Verify device-specific instructions before flashing.</small></footer><script src="script.js"></script></body></html>
